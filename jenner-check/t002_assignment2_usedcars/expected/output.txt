@@ -1,0 +1,193 @@
+EXST 700X Assignment 02                                                      1
+Samir Prasun, SECTION 2
+
+Obs    PRICE    MILEAGE
+
+  1     5800       80
+  2     2800      110
+  3     5300       75
+  4     6800       92
+  5     6500       87
+  6     3000       90
+  7     9000       67
+  8     8500       76
+  9     4200      120
+ 10     3400       89
+ 11     5500       80
+ 12     1500      120
+ 13     4000       98
+ 14     3300       85
+ 15     4500      115
+ 16     5200       78
+ 17     3600       90
+ 18     4000      115
+ 19     7000       85
+
+
+EXST 700X Assignment 02                                                      2
+Samir Prasun, SECTION 2
+
+Obs    COUNTRY    MILEAGE    PRICE    MPG    YEAR
+
+  1    GERMANY       87       6500     22    2001
+  2    GERMANY      120       4200     20    1997
+  3    GERMANY      115       4500     22    1999
+  4    JAPAN         80       5800     34    2004
+  5    JAPAN         92       6800     30    2005
+  6    JAPAN         67       9000     33    2006
+  7    JAPAN         76       8500     32    2006
+  8    JAPAN        120       1500     28    1994
+  9    JAPAN         98       4000     30    2000
+ 10    JAPAN        115       4000     29    1998
+ 11    JAPAN         85       7000     33    2005
+ 12    USA          110       2800     23    2001
+ 13    USA           75       5300     20    2004
+ 14    USA           90       3000     25    2002
+ 15    USA           89       3400     19    2000
+ 16    USA           80       5500     24    2004
+ 17    USA           85       3300     23    2001
+ 18    USA           78       5200     21    2003
+ 19    USA           90       3600     20    2002
+
+
+EXST 700X Assignment 02                                                      3
+Samir Prasun, SECTION 2
+
+Obs    COUNTRY    MILEAGE    PRICE    MPG    YEAR
+
+  1    JAPAN        120       1500     28    1994
+  2    USA          110       2800     23    2001
+  3    USA           90       3000     25    2002
+  4    USA           85       3300     23    2001
+  5    USA           89       3400     19    2000
+  6    USA           90       3600     20    2002
+  7    JAPAN         98       4000     30    2000
+  8    JAPAN        115       4000     29    1998
+  9    GERMANY      120       4200     20    1997
+ 10    GERMANY      115       4500     22    1999
+ 11    USA           78       5200     21    2003
+ 12    USA           75       5300     20    2004
+ 13    USA           80       5500     24    2004
+ 14    JAPAN         80       5800     34    2004
+ 15    GERMANY       87       6500     22    2001
+ 16    JAPAN         92       6800     30    2005
+ 17    JAPAN         85       7000     33    2005
+ 18    JAPAN         76       8500     32    2006
+ 19    JAPAN         67       9000     33    2006
+
+
+EXST 700X Assignment 02                                                      4
+Samir Prasun, SECTION 2
+
+Obs    COUNTRY    MILEAGE    PRICE    MPG    YEAR
+
+  1    JAPAN         76       8500     32    2006
+  2    JAPAN         67       9000     33    2006
+  3    JAPAN         92       6800     30    2005
+  4    JAPAN         85       7000     33    2005
+  5    USA           75       5300     20    2004
+  6    USA           80       5500     24    2004
+  7    JAPAN         80       5800     34    2004
+  8    USA           78       5200     21    2003
+  9    USA           90       3000     25    2002
+ 10    USA           90       3600     20    2002
+ 11    USA          110       2800     23    2001
+ 12    USA           85       3300     23    2001
+ 13    GERMANY       87       6500     22    2001
+ 14    USA           89       3400     19    2000
+ 15    JAPAN         98       4000     30    2000
+ 16    GERMANY      115       4500     22    1999
+ 17    JAPAN        115       4000     29    1998
+ 18    GERMANY      120       4200     20    1997
+ 19    JAPAN        120       1500     28    1994
+
+
+EXST 700X Assignment 02                                                      5
+Samir Prasun, SECTION 2
+
+The UNIVARIATE Procedure
+Variable:  PRICE
+
+                            Moments
+
+N                          19    Sum Weights                 19
+Mean               4942.10526    Sum Observations         93900
+Std Deviation      1973.24206    Variance            3893684.21
+Skewness           0.49311251    Kurtosis            -0.1868665
+Uncorrected SS      534150000    Corrected SS        70086315.8
+Coeff Variation    39.9271555    Std Error Mean      452.692774
+
+
+              Basic Statistical Measures
+ 
+    Location                    Variability
+
+Mean     4942.105     Std Deviation               1973
+Median   4500.000     Variance                 3893684
+Mode     4000.000     Range                       7500
+                      Interquartile Range         3100
+
+
+           Tests for Location: Mu0=0
+ 
+Test           -Statistic-    -----p Value------
+
+Student's t    t  10.91713    Pr > |t|    <.0001
+Sign           M       9.5    Pr >= |M|   <.0001
+Signed Rank    S        95    Pr >= |S|   <.0001
+
+
+Quantiles (Definition 5)
+ 
+Level         Quantile
+
+100% Max          9000
+99%               9000
+95%               9000
+90%               8500
+75% Q3            6500
+50% Median        4500
+25% Q1            3400
+10%               2800
+5%                1500
+1%                1500
+0% Min            1500
+
+
+
+EXST 700X Assignment 02                                                      6
+Samir Prasun, SECTION 2
+
+The UNIVARIATE Procedure
+Variable:  PRICE
+
+        Extreme Observations
+ 
+----Lowest----        ----Highest---
+ 
+Value      Obs        Value      Obs
+
+ 1500       19         6500       13
+ 2800       11         6800        3
+ 3000        9         7000        4
+ 3300       12         8500        1
+ 3400       14         9000        2
+
+
+EXST 700X Assignment 02                                                      7
+Samir Prasun, SECTION 2
+
+The MEANS Procedure
+
+Analysis Variable : MPG
+
+            N
+COUNTRY   Obs   N          Mean       Std Dev       Minimum       Maximum
+-------------------------------------------------------------------------
+GERMANY     3   3    21.3333333     1.1547005    20.0000000    22.0000000
+
+JAPAN       8   8    31.1250000     2.1671245    28.0000000    34.0000000
+
+USA         8   8    21.8750000     2.1671245    19.0000000    25.0000000
+-------------------------------------------------------------------------
+

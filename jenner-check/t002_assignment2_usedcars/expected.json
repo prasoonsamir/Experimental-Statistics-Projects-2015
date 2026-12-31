@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-31T06:53:03.726504Z",
+  "_captured_run_id": "r_3cb4ea42d68c45bcb76531702df966b6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.USEDCARS has 19 observations and 5 variables.",
+    "NOTE: PROCEDURE PRINT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

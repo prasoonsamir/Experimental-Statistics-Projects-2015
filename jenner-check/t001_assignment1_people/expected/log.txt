@@ -1,0 +1,77 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          dm 'log;clear;output;clear';
+5          options nodate nocenter ls=78 ps=55;
+NOTE: Option LS changed to 78.
+NOTE: Option PS changed to 55.
+6          OPTIONS FORMCHAR="|----|+|---+=|-/\<>*";
+NOTE: Option FORMCHAR changed to |----|+|---+=|-/\<>*.
+7          ODS listing; ods graphics off;
+NOTE: ODS Graphics is OFF.
+8          title1 'Lab1, Problem 2, Your name, Lab section ';
+9          title2 "EXST 7005 Assignment 1";
+10         data people;
+11         input gender $ height weight;
+12         datalines;
+27         ;
+
+NOTE: The data set WORK.PEOPLE has 14 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28         proc sort data=people;
+29         by gender;
+30         run;
+NOTE: There were 14 observations read from the data set WORK.PEOPLE.
+NOTE: The data set WORK.PEOPLE has 14 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31         proc print data=people;
+32         title3 "Raw data sorted only by gender";
+33         run;
+
+NOTE: There were 14 observations read from the data set WORK.PEOPLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34         proc sort data=people;
+35         by gender height weight;
+36         run;
+NOTE: There were 14 observations read from the data set WORK.PEOPLE.
+NOTE: The data set WORK.PEOPLE has 14 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         proc print data=people;
+38         title3 "Raw data sorted by gender, height and weight ";
+39         run;
+
+NOTE: There were 14 observations read from the data set WORK.PEOPLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40         proc univariate data=people plot; by gender;
+41         title3 "Univariate procedure output done separately by gender ";
+42         title4 "The analysis was done for two quantitative variables";
+43         var height weight;
+44         run;
+NOTE: There were 14 observations read from the data set WORK.PEOPLE.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         quit;
