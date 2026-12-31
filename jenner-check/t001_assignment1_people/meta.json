@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assignment1_people",
+  "source_file": "Assignment 1",
+  "source_blob_sha": "2dd224f8954280bd5fb94f68348c055518e7d03b",
+  "source_commit": "060bec7d95a06334d2ee2420bc2ba8327e30662b",
+  "notes": "Sorts 14 gender/height/weight rows, prints them, runs PROC UNIVARIATE by gender; script is a byte-identical copy"
+}

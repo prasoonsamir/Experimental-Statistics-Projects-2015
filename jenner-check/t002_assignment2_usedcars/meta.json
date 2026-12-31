@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_assignment2_usedcars",
+  "source_file": "assignment2.sas",
+  "source_blob_sha": "f8e7e9063bc3d42bb959d33003a4db866b2cdf57",
+  "source_commit": "060bec7d95a06334d2ee2420bc2ba8327e30662b",
+  "notes": "Used-car listing: PRINT/SORT/UNIVARIATE/MEANS on 19 inline rows; byte-identical copy"
+}
